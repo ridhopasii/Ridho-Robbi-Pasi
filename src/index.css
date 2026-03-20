@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-toba-green: #15803d;
+  --color-toba-accent: #22c55e;
+  --color-toba-light: #f0fdf4;
+}
+
+@layer base {
+  body {
+    @apply text-slate-900 antialiased selection:bg-green-100 selection:text-green-900;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-lg border border-white/20 shadow-xl;
+}
+
+.premium-shadow {
+  box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.08);
+}
+
+.nav-link-active {
+  @apply text-toba-green after:w-full;
+}
+
+.nav-link {
+  @apply relative py-2 transition-colors hover:text-toba-green after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-toba-green after:transition-all hover:after:w-full;
+}
